@@ -1,0 +1,10 @@
+SIZE 10 10
+START 9 9
+MOVE LEFT
+
+
+
+
+
+
+
